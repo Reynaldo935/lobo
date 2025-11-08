@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información sobre Lobos</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #000;
+        }
+
+        /* CABECERA */
+        header {
+            background-color: #0b3c78;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header h2 {
+            margin: 5px 0 0 0;
+            font-size: 16px;
+            font-weight: normal;
+        }
+
+        /* BANNER DE IMÁGENES */
+        .banner {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            background-color: #f3f3f3;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+        .banner img {
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+        }
+
+        /* CONTENEDOR */
+        .container {
+            display: flex;
+            max-width: 1100px;
+            margin: auto;
+            border-left: 1px solid #ccc;
+            border-right: 1px solid #ccc;
+        }
+
+        /* SIDEBAR */
+        aside {
+            width: 220px;
+            background-color: #f6d7b0;
+            padding: 15px;
+            border-right: 1px solid #ccc;
+        }
+        aside h3 {
+            margin-top: 0;
+            font-size: 14px;
+            color: #333;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+        aside ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        aside li {
+            margin: 10px 0;
+        }
+        aside a {
+            text-decoration: none;
+            color: #0b3c78;
+            font-size: 14px;
+        }
+        aside a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            flex: 1;
+            padding: 20px;
+        }
+        .info-section h2 {
+            color: #0b3c78;
+            margin-top: 0;
+        }
+        .wolf-image {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .wolf-image img {
+            max-width: 350px;
+            border: 2px solid #ccc;
+        }
+
+        table {
+            width: 100%;
+            border: 1px solid #ccc;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 10px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background-color: #e0e8f0;
+            color: #0b3c78;
+        }
+
+        /* ENLACES */
+        .links-box {
+            margin-top: 20px;
+            background-color: #f3f3f3;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .links-box h4 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #0b3c78;
+        }
+        .links-box ul {
+            padding-left: 20px;
+        }
+        .links-box li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>WOLF WORLD</h1>
+        <h2>Información sobre Lobos - "Donde nace el conocimiento"</h2>
+    </header>
+
+    <!-- Banner de imágenes estilo CERN -->
+    <div class="banner">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Wolf_National_Geographic.png" alt="Lobo 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Canis_lupus_lupus_qtl1.jpg" alt="Lobo 2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Canis_lupus_signatus_%28Spanish_wolf%29.jpg" alt="Lobo 3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Canis_lupus_laying.jpg" alt="Lobo 4">
+    </div>
+
+    <div class="container">
+        <!-- Barra lateral -->
+        <aside>
+            <h3>Este sitio</h3>
+            <ul>
+                <li><a href="#">🌲 Hábitat</a></li>
+                <li><a href="#">🐺 Comportamiento</a></li>
+                <li><a href="#">🌍 Conservación</a></li>
+                <li><a href="#">📸 Galería</a></li>
+            </ul>
+            <h3>General</h3>
+            <ul>
+                <li><a href="#">Historia</a></li>
+                <li><a href="#">Proyectos</a></li>
+                <li><a href="#">Educación</a></li>
+            </ul>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main>
+            <div class="info-section">
+                <h2>Sobre los Lobos</h2>
+                <p>Los lobos (Canis lupus) son animales sociales que viven en manadas organizadas. Cada manada tiene una estructura jerárquica que permite la cooperación en la caza y la protección de los cachorros.</p>
+                <p>Existen diversas subespecies, como el lobo ártico, el lobo ibérico y el lobo rojo. Son carnívoros oportunistas, alimentándose principalmente de grandes herbívoros, aunque también pueden cazar presas pequeñas o alimentarse de carroña.</p>
+            </div>
+
+            <div class="wolf-image">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Canis_lupus_laying.jpg" alt="Lobo descansando">
+            </div>
+
+            <div class="info-section">
+                <h2>Hábitat</h2>
+                <p>Los lobos se distribuyen en una gran variedad de hábitats: bosques templados, tundras heladas, praderas abiertas y montañas. Su adaptabilidad les permite sobrevivir en condiciones muy diversas.</p>
+
+                <h2>Comportamiento</h2>
+                <p>Los lobos utilizan el aullido como principal forma de comunicación. También marcan su territorio con señales olfativas y mantienen fuertes vínculos familiares dentro de la manada.</p>
+
+                <h2>Conservación</h2>
+                <p>Aunque han sido perseguidos durante siglos, hoy en día existen programas de conservación que buscan protegerlos y reintroducirlos en áreas donde se han extinguido. Aun así, la pérdida de hábitat y la caza furtiva siguen siendo amenazas.</p>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="2">Datos Clave sobre Lobos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Especie</td>
+                        <td>Lobo Gris, Lobo Ártico, Lobo Rojo</td>
+                    </tr>
+                    <tr>
+                        <td>Hábitat</td>
+                        <td>Bosques, tundras, praderas</td>
+                    </tr>
+                    <tr>
+                        <td>Dieta</td>
+                        <td>Carnívora (ciervos, alces, conejos)</td>
+                    </tr>
+                    <tr>
+                        <td>Esperanza de vida</td>
+                        <td>6-8 años (hasta 13 en cautiverio)</td>
+                    </tr>
+                    <tr>
+                        <td>Peso</td>
+                        <td>30-80 kg dependiendo de la subespecie</td>
+                    </tr>
+                    <tr>
+                        <td>Tamaño de la manada</td>
+                        <td>5 a 12 miembros</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="links-box">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li>Historia de los lobos</li>
+                    <li>Manadas famosas</li>
+                    <li>Proyectos de conservación</li>
+                    <li>Leyendas y cultura</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
